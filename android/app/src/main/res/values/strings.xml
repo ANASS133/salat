@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Salat Settat</string>
+    <string name="widget_small_label">Salat Countdown (2×2)</string>
+    <string name="widget_small_description">Next Settat prayer time, live countdown, and interval progress.</string>
+    <string name="widget_medium_label">Salat Prayer Strip (4×2)</string>
+    <string name="widget_medium_description">Settat Hijri date and all 5 obligatory prayers at a glance.</string>
+    <string name="widget_large_label">Salat Full Schedule (4×4)</string>
+    <string name="widget_large_description">Full Settat daily timings including Sunrise, Imsak, and Midnight.</string>
+    <string name="widget_refresh_cd">Refresh prayer times</string>
+</resources>
